@@ -196,7 +196,7 @@ output "manifests" {
           interval = "6h"
           url      = "oci://ghcr.io/authelia/chartrepo/authelia"
           ref = {
-            tag = "0.11.22" # renovate: datasource=docker depName=ghcr.io/authelia/chartrepo/authelia depType=helm_regex
+            tag = "0.11.23" # renovate: datasource=docker depName=ghcr.io/authelia/chartrepo/authelia depType=helm_regex
           }
           layerSelector = {
             mediaType = "application/vnd.cncf.helm.chart.content.v1.tar+gzip"
