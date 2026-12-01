@@ -16,7 +16,7 @@ module "llama-cpp" {
   images = {
     llama-swap = {
       repository = "zot.cluster.internal/randomcoww/llama-swap-vulkan"
-      tag        = "v11030.20261123.1795475296@sha256:46f3a91f426bc272e54585e9dd24e810450c385f40f818d990f5ea142f94154b" # renovate: datasource=docker depName=zot.cluster.internal/randomcoww/llama-swap-vulkan
+      tag        = "v11030.20261130.1796085864@sha256:041fc2d387ec4883c1bfe41f694fd919018e8a4bb05ece72db38348940d0e4b4" # renovate: datasource=docker depName=zot.cluster.internal/randomcoww/llama-swap-vulkan
     }
   }
   image_volumes = flatten(concat([
