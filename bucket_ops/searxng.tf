@@ -12,7 +12,7 @@ module "searxng" {
   images = {
     searxng = {
       repository = "ghcr.io/searxng/searxng"
-      tag        = "latest@sha256:ed612bcab7f48e67f0bb70c8aa0b9a8741cc2fa5d3b1ec21ad220441d7187c3f" # renovate: datasource=docker depName=ghcr.io/searxng/searxng
+      tag        = "latest@sha256:7d1e975e820c560e7779ed6b6e60d813027211b43114f2cc2b41ce4b065f5f23" # renovate: datasource=docker depName=ghcr.io/searxng/searxng
     }
     searxng-mcp = {
       repository = "docker.io/isokoliuk/mcp-searxng"

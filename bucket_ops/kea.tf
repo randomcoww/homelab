@@ -5,11 +5,11 @@ module "kea" {
   images = {
     kea = {
       repository = "zot.cluster.internal/randomcoww/kea"
-      tag        = "v3.3.3.1795476115@sha256:9de83b86985d7a1d960f42fba1e86afa4895ed0bd284821f4bb7e5519402d5b1" # renovate: datasource=docker depName=zot.cluster.internal/randomcoww/kea
+      tag        = "v3.3.4.1796086736@sha256:ac1c81d8a41333e71f0b44ef5604296c9a4b219b3a091ecb67754c9528eed9fc" # renovate: datasource=docker depName=zot.cluster.internal/randomcoww/kea
     }
     ipxe = {
       repository = "zot.cluster.internal/randomcoww/ipxe"
-      tag        = "v2.0.0.1795476871@sha256:e2203da26af495cc65a88f433952baa8bed2264e3039c08616888d7051dd7ea3" # renovate: datasource=docker depName=zot.cluster.internal/randomcoww/ipxe
+      tag        = "v2.0.0.1796088358@sha256:53135132259260488919008c3ae39947acf65ded34a8912a48b75bbb5e337b71" # renovate: datasource=docker depName=zot.cluster.internal/randomcoww/ipxe
     }
   }
   peer_service_ips = [

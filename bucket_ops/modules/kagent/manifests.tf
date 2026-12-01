@@ -78,7 +78,7 @@ locals {
       image = {
         registry   = "zot.cluster.internal"
         repository = "randomcoww/kagent-ui-patched"
-        tag        = "v0.10.6.1795474945@sha256:02dc3a4afa6d8c836a71d9411927ce370a4b624b5483c2a2692ea32ef2165344" # renovate: datasource=docker depName=zot.cluster.internal/randomcoww/kagent-ui-patched
+        tag        = "v0.10.7.1796085448@sha256:59216c1076153a121a105926dd026ecebf715e1e4461371bda7a05b9b983b1ed" # renovate: datasource=docker depName=zot.cluster.internal/randomcoww/kagent-ui-patched
       }
       streamTimeoutSeconds = "3600"
       nginx = {
