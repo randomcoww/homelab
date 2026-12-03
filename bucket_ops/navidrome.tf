@@ -50,7 +50,7 @@ module "navidrome" {
     }
     litestream = {
       repository = "docker.io/litestream/litestream"
-      tag        = "0.5.18@sha256:513bff62a88fc0c86c73d27333c41c54c89fe890a7c32a551600adff9309b11b" # renovate: datasource=docker depName=docker.io/litestream/litestream
+      tag        = "0.5.19@sha256:d079dc4d93507f3ac8c7b6a34ede85433056002eacc463f401dc5624e7fff25c" # renovate: datasource=docker depName=docker.io/litestream/litestream
     }
   }
   extra_envs = {
