@@ -1,4 +1,4 @@
-resource "minio_s3_object" "fluxcd-agent-substrate-crds" {
+resource "minio_s3_object" "fluxcd-substrate-crds" {
   for_each = {
     "manifest.yaml" = join("\n---\n", [
       for _, m in [
@@ -6,7 +6,7 @@ resource "minio_s3_object" "fluxcd-agent-substrate-crds" {
           apiVersion = "helm.toolkit.fluxcd.io/v2"
           kind       = "HelmRelease"
           metadata = {
-            name      = "agent-substrate-crds"
+            name      = "substrate-crds"
             namespace = "ate-system"
           }
           spec = {
@@ -22,7 +22,7 @@ resource "minio_s3_object" "fluxcd-agent-substrate-crds" {
                 }
               }
             }
-            releaseName = "agent-substrate-crds"
+            releaseName = "substrate-crds"
             install = {
               createNamespace = true
               remediation = {
@@ -66,7 +66,7 @@ resource "minio_s3_object" "fluxcd-agent-substrate-crds" {
   }
 
   bucket_name  = "fluxcd"
-  object_name  = "agent-substrate-crds/${each.key}"
+  object_name  = "substrate-crds/${each.key}"
   content_type = "application/yaml"
   content      = each.value
 
