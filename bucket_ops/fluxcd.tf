@@ -185,6 +185,7 @@ resource "helm_release" "fluxcd-bucket" {
           agentgateway           = ["agentgateway-crds"]
           agentgateway-crs       = ["agentgateway-crds"]
           navidrome              = ["trust-manager-crs", "gateway-api-crds", "mountpoint-s3-csi", "authelia"] # uses gateway-api externalAuth
+          agent-substrate-crds   = []
           kagent-crds            = []
           kagent                 = ["kagent-crds", "authelia"]
           kagent-crs             = ["kagent-crds", "hindsight", "agentgateway-crs"]
