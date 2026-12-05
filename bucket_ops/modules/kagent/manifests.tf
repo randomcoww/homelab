@@ -244,6 +244,9 @@ module "postgres-secret" {
   namespace = var.namespace
   app       = var.name
   release   = var.release
+  labels = {
+    "cnpg.io/reload" = ""
+  }
   data = {
     username = local.postgres_username
     password = random_password.postgres-password.result

@@ -17,6 +17,9 @@ module "cnpg-secret" {
   namespace = var.namespace
   app       = var.name
   release   = var.release
+  labels = {
+    "cnpg.io/reload" = ""
+  }
   data = {
     # cngp params
     username = local.postgres_username
