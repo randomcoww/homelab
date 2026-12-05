@@ -22,7 +22,7 @@ module "lldap" {
   images = {
     lldap = {
       repository = "ghcr.io/lldap/lldap"
-      tag        = "v0.6.3-alpine-rootless@sha256:ba2c50930ea998eefd5454aa678a7977448019248b1827da87d330df0b71c284" # renovate: datasource=docker depName=ghcr.io/lldap/lldap
+      tag        = "v0.6.4-alpine-rootless@sha256:98f9d3d5f73e8390fdb4a01bb571e3aa8a0b317724e7641f4bbb5f4219e37e58" # renovate: datasource=docker depName=ghcr.io/lldap/lldap
     }
   }
   extra_envs = {

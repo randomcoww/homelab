@@ -18,7 +18,7 @@ resource "minio_s3_object" "fluxcd-substrate-podcert" {
                 interval = "6h"
                 url      = "oci://ghcr.io/kagent-dev/substrate/helm/substrate-podcert"
                 ref = {
-                  tag = "1.0.0" # renovate: datasource=docker depName=ghcr.io/kagent-dev/substrate/helm/substrate-podcert depType=helm_regex
+                  tag = "1.0.1" # renovate: datasource=docker depName=ghcr.io/kagent-dev/substrate/helm/substrate-podcert depType=helm_regex
                 }
               }
             }
