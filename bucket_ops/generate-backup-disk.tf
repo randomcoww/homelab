@@ -5,7 +5,7 @@ module "generate-backup-disk" {
   images = {
     backup-runner = {
       repository = "zot.cluster.internal/randomcoww/coreos-installer"
-      tag        = "v1.1796089558@sha256:eb4bb12bca9053b660b76543c18a307028e52cc652a893a5b4ba5a0f2a8bfa46" # renovate: datasource=docker depName=zot.cluster.internal/randomcoww/coreos-installer
+      tag        = "v1.1796694466@sha256:7137649e80bd4345caced186c04d451b93774a4afd6580eabdca0689d7ab535e" # renovate: datasource=docker depName=zot.cluster.internal/randomcoww/coreos-installer
     }
   }
   cosa_build_tag_karg = local.netboot_custom_kargs.build_tag
