@@ -9,7 +9,7 @@ module "kea" {
     }
     ipxe = {
       repository = "zot.cluster.internal/randomcoww/ipxe"
-      tag        = "v2.0.0.1796088358@sha256:53135132259260488919008c3ae39947acf65ded34a8912a48b75bbb5e337b71" # renovate: datasource=docker depName=zot.cluster.internal/randomcoww/ipxe
+      tag        = "v2.0.0.1796693587@sha256:16cb918d40b08de736be5ef7f60f229851806b6e3fed1b37e95df273fc0240a4" # renovate: datasource=docker depName=zot.cluster.internal/randomcoww/ipxe
     }
   }
   peer_service_ips = [

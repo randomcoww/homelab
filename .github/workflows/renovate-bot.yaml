@@ -11,7 +11,7 @@ jobs:
   renovate:
     runs-on: renovate-${{ github.event.repository.name }}
     container:
-      image: ghcr.io/renovatebot/renovate:45.16@sha256:6c84e7e51d517bddbb0f62c1c2d4dc5288c1d4ee6436a202b85155c981eca9e4
+      image: ghcr.io/renovatebot/renovate:45.20@sha256:731131c219dc081c62a06d9f17e30de9343c487a78dc2ac6eb577fcab527f9c5
     permissions:
       contents: write
       issues: write
