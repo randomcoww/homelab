@@ -37,15 +37,15 @@ module "kubernetes-master" {
   images = {
     apiserver = {
       repository = "registry.k8s.io/kube-apiserver"
-      tag        = "v1.37.3@sha256:1a00343a748fe98faed757d719c4836465dfc63c96a6d3d07f2fc20397971773" # renovate: datasource=docker depName=registry.k8s.io/kube-apiserver
+      tag        = "v1.37.4@sha256:f5047cb8d8f62ba5839d6bdff81857c87674f456f32137c98d7e76265b3ed62f" # renovate: datasource=docker depName=registry.k8s.io/kube-apiserver
     }
     controller-manager = {
       repository = "registry.k8s.io/kube-controller-manager"
-      tag        = "v1.37.3@sha256:93a91189c9d78dff3143362a1e475a3edd04e8f01b91e621f23fdac3dea7cf8d" # renovate: datasource=docker depName=registry.k8s.io/kube-controller-manager
+      tag        = "v1.37.4@sha256:4346f683d7ae1593d4a256cf6adb18acb80bacc99a147a10c1bab03d591c7c58" # renovate: datasource=docker depName=registry.k8s.io/kube-controller-manager
     }
     scheduler = {
       repository = "registry.k8s.io/kube-scheduler"
-      tag        = "v1.37.3@sha256:baff652412202ea98dddc5caa2070800afb267374b3527b344105ae16689f933" # renovate: datasource=docker depName=registry.k8s.io/kube-scheduler
+      tag        = "v1.37.4@sha256:30b53ba2fbd7bfc563614875be6d6f7c17816c4203f4fcee4ce6224e26d5566e" # renovate: datasource=docker depName=registry.k8s.io/kube-scheduler
     }
   }
   ports = {

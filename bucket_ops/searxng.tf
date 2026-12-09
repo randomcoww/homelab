@@ -16,7 +16,7 @@ module "searxng" {
     }
     searxng-mcp = {
       repository = "docker.io/isokoliuk/mcp-searxng"
-      tag        = "2.12.0@sha256:75b5e1d71b2659b6f170bf2ffee7567a68d7d9f16c7ed122b35c29b0f291f330" # renovate: datasource=docker depName=docker.io/isokoliuk/mcp-searxng
+      tag        = "2.13.0@sha256:c1a5461549520f2c30d43fe23298898cf047221d7f25b1284609750bd7dacc4f" # renovate: datasource=docker depName=docker.io/isokoliuk/mcp-searxng
     }
   }
   extra_mcp_envs = {
