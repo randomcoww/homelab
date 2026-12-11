@@ -2,7 +2,6 @@ output "manifests" {
   value = concat([
     module.pg-owner-secret.manifest,
     module.pg-readwrite-secret.manifest,
-    module.minio-user-secret.manifest,
     module.configmap.manifest,
     ], [
     for _, m in [
