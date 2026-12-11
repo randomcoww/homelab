@@ -190,6 +190,9 @@ output "manifests" {
           }
           values = {
             agent = {
+              podAnnotations = {
+                "checksum/secret" = sha256(module.secret.manifest)
+              }
               mapAgentSecret = false
               env = {
                 WOODPECKER_SERVER = "${var.name}-server.${var.namespace}:9000"
@@ -224,6 +227,23 @@ output "manifests" {
               ]
             }
             server = {
+              podAnnotations = {
+                "checksum/secret" = sha256(module.secret.manifest)
+                "secret.reloader.stakater.com/reload" = join(",", [
+                  "${var.name}-client-tls",
+                ])
+              }
+              metrics = {
+                enabled = true
+              }
+              prometheus = {
+                podmonitor = {
+                  enabled = true
+                }
+                rules = {
+                  enabled = true
+                }
+              }
               createAgentSecret = false
               env = {
                 PG_URI = {

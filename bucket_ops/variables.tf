@@ -14,6 +14,14 @@ variable "github_mcp_token" {
   type = string
 }
 
+variable "github_woodpecker_oidc_client_id" {
+  type = string
+}
+
+variable "github_woodpecker_oidc_client_secret" {
+  type = string
+}
+
 variable "smtp_host" {
   type = string
 }

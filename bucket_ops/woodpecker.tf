@@ -3,9 +3,9 @@ module "woodpecker" {
   name                      = "woodpecker"
   namespace                 = "woodpecker"
   ca_issuer_name            = local.cert_issuers.ca_internal
-  github_oidc_client_id     = "Ov23liBnpUQDpgQMt0Wf"
-  github_oidc_client_secret = "a2bb9f3e3b89e78b1d4ca3af75c34ac04e62928a"
-  github_usernames          = ["randomcoww"]
+  github_oidc_client_id     = var.github_woodpecker_oidc_client_id
+  github_oidc_client_secret = var.github_woodpecker_oidc_client_secret
+  github_usernames          = [var.github_username]
   ingress_hostname          = local.endpoints.woodpecker.hostname
   gateway_ref = {
     name      = local.services.cilium.name
