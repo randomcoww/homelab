@@ -150,7 +150,7 @@ module "deployment" {
           }
           ], [
           {
-            name = "pg_uri"
+            name = "PG_URI"
             valueFrom = {
               secretKeyRef = {
                 name = "${var.name}-pg-app"
@@ -161,7 +161,7 @@ module "deployment" {
           {
             name = "LLDAP_DATABASE_URL"
             value = join("&", [
-              "$(pg_uri)?sslmode=verify-full",
+              "$(PG_URI)?sslmode=verify-full",
               "sslrootcert=${local.pg_tls_path}/ca.crt",
               "sslcert=${local.pg_tls_path}/tls.crt",
               "sslkey=${local.pg_tls_path}/tls.key",
