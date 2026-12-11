@@ -196,6 +196,10 @@ locals {
     kagent = {
       hostname = "kagent.${local.domains.public}"
     }
+    woodpecker = {
+      hostname = "woodpecker.${local.domains.public}"
+      tunnel   = true
+    }
   }
 
   # All host exposed ports - do not overlap! #
