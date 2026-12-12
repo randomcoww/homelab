@@ -66,6 +66,13 @@ resource "minio_s3_object" "fluxcd-trust-manager" {
                   }
                 }
               }
+              secretTargets = {
+                enabled = true
+                authorizedSecrets = [
+                  "trust-manager-ca-internal",
+                  "trust-manager-ca-internal-bundle",
+                ]
+              }
             }
           }
         },

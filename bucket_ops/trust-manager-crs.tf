@@ -32,6 +32,9 @@ resource "minio_s3_object" "fluxcd-trust-manager-crs" {
               configMap = {
                 key = "ca.crt"
               }
+              secret = {
+                key = "ca.crt"
+              }
             }
           }
         },
@@ -55,6 +58,9 @@ resource "minio_s3_object" "fluxcd-trust-manager-crs" {
             ]
             target = {
               configMap = {
+                key = "ca.crt"
+              }
+              secret = {
                 key = "ca.crt"
               }
             }
