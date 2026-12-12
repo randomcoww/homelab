@@ -247,7 +247,7 @@ output "manifests" {
                 image = {
                   reference = join(":", [
                     "ghcr.io/cloudnative-pg/pgvector",
-                    "0.8.7-18-trixie@sha256:15b5b18ae018529f6b68045affa6cbeb36bbda63079451a215e51b3ae85b64a7", # renovate: datasource=docker depName=ghcr.io/cloudnative-pg/pgvector
+                    "1.0.0-18-trixie@sha256:092fa9ef93058a1be8f7579fb95c07e05c36791a9ea236e5acf3fe7a91279fa6", # renovate: datasource=docker depName=ghcr.io/cloudnative-pg/pgvector
                   ])
                 }
               },
