@@ -2,6 +2,27 @@ locals {
   timezone       = "America/Los_Angeles"
   butane_version = "1.5.0"
 
+  users = [
+    {
+      name     = "fcos"
+      home_dir = "/var/home/fcos"
+      groups = [
+        "adm",
+        "sudo",
+        "systemd-journal",
+        "wheel",
+      ],
+    },
+    {
+      name     = "agent"
+      home_dir = "/var/home/agent"
+      groups = [
+        "adm",
+        "systemd-journal",
+      ],
+    },
+  ]
+
   networks = {
     for key, network in {
       # Client access
