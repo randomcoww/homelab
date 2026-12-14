@@ -10,7 +10,7 @@ locals {
 
   netboot_images = {
     for name, tag in {
-      default = "44.20261020.20.1.1792717263" # renovate: datasource=github-tags depName=randomcoww/fedora-coreos-config-custom
+      default = "45.20261212.20.1.1797225522" # renovate: datasource=github-tags depName=randomcoww/fedora-coreos-config-custom
     } :
     name => {
       kernel    = "fedora-coreos-${tag}-live-kernel.$${buildarch:uristring}"
